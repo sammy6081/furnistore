@@ -1,0 +1,39 @@
+/* Tailwind minimal - include only essential utilities used in templates.
+   In production build a full Tailwind with your config. Here we define a small subset. */
+
+/* Custom furniture color */
+:root {
+  --furniture: #c4b5a1;
+}
+
+/* Basic resets & utilities */
+*{box-sizing:border-box}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+.container{max-width:1120px;margin:0 auto}
+.bg-furniture{background-color:var(--furniture)}
+.text-white{color:#fff}
+.bg-white{background:#fff}
+.rounded{border-radius:8px}
+.rounded-lg{border-radius:12px}
+.shadow{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.p-4{padding:1rem}
+.mt-2{margin-top:.5rem}
+.mt-3{margin-top:.75rem}
+.mt-4{margin-top:1rem}
+.font-bold{font-weight:700}
+.text-2xl{font-size:1.5rem}
+.text-3xl{font-size:1.875rem}
+.grid{display:grid}
+.gap-6{gap:1.5rem}
+.aspect-w-4{position:relative;padding-bottom:75%}
+.aspect-h-3{}
+.aspect-w-4 img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+@media (min-width:640px){
+ .sm\\:grid-cols-2{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+ .md\\:grid-cols-3{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+ .lg\\:grid-cols-4{grid-template-columns:repeat(4,1fr)}
+}
